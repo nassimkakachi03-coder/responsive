@@ -1,0 +1,56 @@
+#hero .top{
+    display: flex;
+    flex-direction: column;
+ 
+    align-items: center;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+  padding: 40px
+
+}
+#hero p{
+    font-size: 20px;
+    color: #6E6E73;
+    padding: 10px;
+    max-width: 566px;
+    max-height: 65px;
+    margin: 0;
+}
+#hero .top h1,
+#hero .top p,
+#hero .top button {
+    margin: 1rem; 
+    padding: 0;
+    max-width: 700px;
+
+}
+#hero .top h1{
+font-size: 61px;
+font-weight: bold;
+}
+#hero button{
+background-color: black;
+border: none;
+
+width: 170px;
+font-size: 30px;
+width: 100%;
+}
+#hero button a{
+    text-decoration: none;
+    color: #2997FF ;
+}
+
+@media screen and (max-width: 1200px) {
+#hero .top img{
+ max-width: 720px;
+}
+}
+
+
+@media screen and (max-width: 450px){
+       #hero .top img{
+ max-width: 450px;
+}
+}

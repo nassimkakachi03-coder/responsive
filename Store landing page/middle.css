@@ -1,0 +1,38 @@
+#product{
+   background-image: url(image/iphone14.png);
+   
+   display: flex;
+   flex-direction: column;
+align-items: center;
+
+   width: 1712px;
+   height: 748px;
+max-width: 100%;
+
+width: 100%;
+background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#product h1{
+font-weight: bold;
+font-size: 56px;
+}
+#product p{
+   font-weight: normal;
+   font-size: 28px;
+}
+#product button{
+   width:170px;
+   height: 29px;
+   font-size: 21px;
+   border: none;
+   background-color: inherit;
+   color: #2997FF;
+}
+#product h1,p,button{
+   margin: 0px;
+   margin-top: 30px;
+   padding:0 ;
+
+}

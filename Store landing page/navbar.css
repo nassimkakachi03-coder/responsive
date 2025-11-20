@@ -1,0 +1,54 @@
+.container{
+    display: flex;
+    flex-direction: row;
+justify-content: space-between;
+   background-color: black;
+   opacity: 80%;
+   margin-bottom: -20px;
+margin: 0;
+
+}
+.container ul{
+      display: flex;
+    flex-direction: row;
+    gap: 70px;
+     list-style: none;
+    
+}
+.container a{
+display: flex;
+align-self: center;
+    color: #86868B;
+    text-decoration: none;
+      font-size: 18px;
+      text-transform: capitalize;
+      padding: 0.5rem;
+   
+}
+.container a:hover{
+color: white;
+}
+
+@media (max-width: 768px)  {
+  .container ul{
+    display: none;
+    
+  }
+  .container .charm--menu-hamburger{
+    display: flex;
+    width: 40px;
+    height: 40px;
+    color: white;
+    margin: 0;
+
+  }
+  .container span{
+    justify-content:space-between ;
+  }
+}
+@media (min-width: 768px){
+  .container .charm--menu-hamburger{
+    display: none;
+
+  }
+}
